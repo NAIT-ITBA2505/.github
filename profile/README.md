@@ -13,10 +13,21 @@ Complete [ITBA1000](https://github.com/NAIT-ITBA1000) and [ITBA1001](https://git
 > This course is available to students in the IT Business Analysis program.
 
 ```mermaid
-flowchart TD
+flowchart LR
     ITBA1000["ITBA1000"] --> course["ITBA2505<br/>Elicitation and Collaboration"]
     ITBA1001["ITBA1001"] --> course
+    course --> ITBA2006["ITBA2006"]
+    course --> ITBA2126["ITBA2126"]
+    course --> ITBA2506["ITBA2506"]
+    course --> ITBA3060["ITBA3060"]
 ```
+
+## Courses that require ITBA2505
+
+- [ITBA2006 · Process Analysis](https://github.com/NAIT-ITBA2006)
+- [ITBA2126 · User Experience (UX) Strategy](https://github.com/NAIT-ITBA2126)
+- [ITBA2506 · Requirements Management](https://github.com/NAIT-ITBA2506)
+- [ITBA3060 · IT Business Analysis Capstone](https://github.com/NAIT-ITBA3060)
 
 ## ITBA links
 
